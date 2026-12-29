@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>McLellan, Marx y los jóvenes hegelianos — resumen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="progreso" aria-hidden="true"><div class="progreso-barra" id="barraProgreso"></div></div>
+
+<header class="barra" id="barraSuperior">
+  <details class="temas" id="menuTemas">
+    <summary>☰ Temas</summary>
+    <nav class="temas-panel" aria-label="Temas de la página">
+      <a href="#idea-central">Idea central</a>
+      <a href="#tema-1">1. Introducción: la escuela de Hegel se divide</a>
+      <a href="#tema-2">2. Bruno Bauer</a>
+      <a href="#tema-3">3. Ludwig Feuerbach</a>
+      <a href="#tema-4">4. Max Stirner</a>
+      <a href="#tema-5">5. Moses Hess</a>
+      <a href="#tema-6">6. Conclusiones de McLellan</a>
+      <a href="#conclusion">Conclusión</a>
+      <a href="#codigo">Código separado</a>
+    </nav>
+  </details>
+
+  <form class="buscador" id="formBuscar" role="search">
+    <label class="sr-only" for="campoBuscar">Buscar una palabra en el resumen</label>
+    <input id="campoBuscar" type="search" placeholder="Buscar palabra…" autocomplete="off">
+    <button type="submit">Buscar</button>
+    <span class="conteo" id="conteo" aria-live="polite"></span>
+    <button type="button" id="anterior" class="icono" title="Resultado anterior" aria-label="Resultado anterior" hidden>‹</button>
+    <button type="button" id="siguiente" class="icono" title="Resultado siguiente" aria-label="Resultado siguiente" hidden>›</button>
+    <button type="button" id="limpiar" class="icono" title="Limpiar búsqueda" aria-label="Limpiar búsqueda" hidden>✕</button>
+  </form>
+
+  <div class="controles">
+    <button type="button" id="letraMenos" title="Letra más pequeña" aria-label="Letra más pequeña">A−</button>
+    <button type="button" id="letraMas" title="Letra más grande" aria-label="Letra más grande">A+</button>
+    <button type="button" id="modoOscuro" title="Modo oscuro o claro" aria-label="Cambiar modo oscuro o claro">☾</button>
+  </div>
+</header>
+
+<main class="pagina">
+  <section class="portada">
+    <img src="assets/portada.webp" alt="Ilustración en grabado: a la izquierda el busto de Hegel en un salón universitario con profesores solemnes; en el centro jóvenes filósofos de los años 1840 debaten en una mesa de café cubierta de libros y periódicos; a la derecha un joven Marx, de espaldas y con libros bajo el brazo, camina hacia una multitud de obreros y las chimeneas de las fábricas, todo bajo un gran sol rojo sobre Berlín">
+    <p class="autor">David McLellan</p>
+    <h1>Marx y los jóvenes hegelianos</h1>
+    <p class="subtitulo">Resumen del libro publicado en 1969 (<em>The Young Hegelians and Karl Marx</em>) · Edición de Martínez Roca, 1971, 179 páginas</p>
+    <blockquote class="epigrafe">
+      <p>«Sólo el conocimiento de la escena intelectual contemporánea y de los conceptos que le son peculiares permite una justa apreciación de tan complejo pensador».</p>
+      <cite>— McLellan, en las conclusiones del libro</cite>
+    </blockquote>
+  </section>
+
+  <article id="contenido">
+    <section id="idea-central" class="seccion">
+      <h2><span class="num">✦</span> Idea central</h2>
+      <div class="idea">
+        <p id="textoIdea">El pensamiento de Marx no nació de la nada: se formó en el clima intelectual de los jóvenes hegelianos, los discípulos radicales de Hegel que en la Alemania de los años 1830 y 1840 llevaron la crítica de la religión hasta la crítica política. De cada uno de ellos Marx tomó algo decisivo —de Bauer el modelo de la crítica, de Feuerbach la inversión materialista de Hegel, de Stirner el impulso para superar el humanismo abstracto y de Hess el camino hacia la economía y el comunismo— y todo ello lo transformó y lo superó. Mostrar esas deudas no disminuye su originalidad: sólo conociendo la escena intelectual de su juventud se aprecia justamente a Marx.</p>
+        <button type="button" id="copiarIdea" class="boton">Copiar idea central</button>
+        <span class="aviso" id="avisoIdea" aria-live="polite"></span>
+      </div>
+
+      <div class="cifras" aria-label="Datos clave del libro">
+        <div class="cifra"><strong>1831</strong><span>muere Hegel y su escuela empieza a dividirse</span></div>
+        <div class="cifra"><strong>1835</strong><span><em>La vida de Jesús</em> de Strauss pone en crisis la teología</span></div>
+        <div class="cifra"><strong>4 figuras</strong><span>Bauer, Feuerbach, Stirner y Hess, un capítulo para cada uno</span></div>
+        <div class="cifra"><strong>1845</strong><span>Marx rompe con todos: <em>La sagrada familia</em> y las <em>Tesis sobre Feuerbach</em></span></div>
+      </div>
+
+      <h3>Índice</h3>
+      <ol class="indice">
+        <li><a href="#tema-1">Introducción: la escuela de Hegel se divide</a></li>
+        <li><a href="#tema-2">Bruno Bauer</a></li>
+        <li><a href="#tema-3">Ludwig Feuerbach</a></li>
+        <li><a href="#tema-4">Max Stirner</a></li>
+        <li><a href="#tema-5">Moses Hess</a></li>
+        <li><a href="#tema-6">Conclusiones de McLellan</a></li>
+        <li><a href="#conclusion">Conclusión</a></li>
+      </ol>
+
+      <h3>El esquema del libro en una cadena</h3>
+      <div class="cadena" aria-label="Esquema: de Hegel a Marx pasando por los jóvenes hegelianos">
+        <div class="eslabon"><strong>Hegel</strong><span>La filosofía definitiva; muere en 1831 y su escuela se divide</span></div>
+        <div class="flecha" aria-hidden="true">→</div>
+        <div class="eslabon"><strong>Jóvenes hegelianos</strong><span>La izquierda radical: crítica de la religión que se vuelve crítica política</span></div>
+        <div class="flecha" aria-hidden="true">→</div>
+        <div class="eslabon"><strong>Bauer · Feuerbach · Stirner · Hess</strong><span>Crítica, materialismo, individuo y comunismo</span></div>
+        <div class="flecha" aria-hidden="true">→</div>
+        <div class="eslabon"><strong>Marx</strong><span>Toma de cada uno lo decisivo, lo transforma y los supera a todos</span></div>
+      </div>
+      <p>Todo el libro sigue esa cadena: McLellan invierte los términos habituales y estudia primero a los contemporáneos de Marx por sí mismos, convencido de que así se comprende mejor la génesis de las ideas de Marx y el clima intelectual de su juventud.</p>
+    </section>
+
+    <section id="tema-1" class="seccion">
+      <h2><span class="num">1</span> Introducción: la escuela de Hegel se divide</h2>
+      <p>En los años siguientes a la muerte de Hegel, en 1831, sus discípulos presentaron un frente unido: la filosofía de Hegel parecía la filosofía definitiva, contaba con el apoyo del ministro de Cultura prusiano y sólo quedaba desarrollar sus implicaciones. Pero la ambigüedad del maestro en materia de religión —¿era panteísta?, ¿creía en la inmortalidad del alma y en un Dios personal?— hizo inevitables las diferencias. La ruptura se hizo evidente en 1835 con <em>La vida de Jesús</em> de David Friedrich Strauss, que trató los relatos evangélicos no como historia ni como símbolos especulativos, sino como mitos nacidos de la conciencia colectiva del pueblo. El efecto fue inmediato y profundo: fue Strauss quien dividió la escuela, a la manera del Parlamento francés, en derecha, centro e izquierda.</p>
+      <p>La derecha —los viejos hegelianos— defendía la reconciliación de filosofía y religión y el orden existente. La izquierda —los jóvenes hegelianos— sacó las consecuencias radicales: si la religión es obra humana, también lo son las instituciones que se apoyan en ella. En la Alemania atrasada, fragmentada y represiva de Federico Guillermo IV, sin vida política libre, la crítica de la religión se convirtió en la forma posible de la crítica política: atacar a la Iglesia era atacar al Estado prusiano que se legitimaba con ella. Sus órganos fueron los <em>Anales de Halle</em> y luego los <em>Anales Alemanes</em> de Arnold Ruge, perseguidos por la censura hasta su supresión.</p>
+      <p>El centro de la agitación berlinesa fue el Doctorclub, el círculo de jóvenes doctores en filosofía que se reunía en los cafés de Berlín, con Bruno Bauer como figura dominante. Carlos Marx, que llegó a Berlín en 1836 a estudiar Derecho, abandonó pronto la poesía y el derecho por la filosofía de Hegel y se acercó al Doctorclub, donde se ganó fama de pensador temible. En 1841 defendió su tesis doctoral sobre la diferencia entre la filosofía de la naturaleza de Demócrito y la de Epicuro, ya con un tono abiertamente ateo y rebelde. Pero Marx nunca fue un joven hegeliano más: desde el principio empujaba la crítica más allá de la filosofía, hacia la política real, y su ruptura con el idealismo del grupo fue cuestión de pocos años.</p>
+    </section>
+
+    <section id="tema-2" class="seccion">
+      <h2><span class="num">2</span> Bruno Bauer</h2>
+      <p>Bruno Bauer (1809-1882) empezó como teólogo hegeliano ortodoxo y defensor de la reconciliación entre filosofía y religión, y acabó como el ateo más militante de la izquierda hegeliana. Su crítica de los evangelios —la <em>Crítica de la historia evangélica de los sinópticos</em> (1841-1842)— sostenía que los evangelios no son mito colectivo, como decía Strauss, ni historia, sino invención literaria consciente de sus autores. Para Bauer, la religión es la alienación de la autoconciencia humana: el hombre proyecta su propia esencia en un Dios extraño y luego se somete a su propia creación. Liberar a la autoconciencia de esa alienación era, para él, la tarea de la crítica.</p>
+      <p>Bauer fue el maestro y amigo íntimo del joven Marx: lo animó a doctorarse, proyectó con él una revista atea y una cátedra en Bonn que la reacción prusiana frustró al destituir a Bauer de su puesto universitario en 1842. Marx colaboró en sus empresas y compartió su radicalismo. Pero Bauer se fue encerrando en la «crítica pura»: la crítica ya no debía servir a ningún partido ni a ninguna causa práctica, y despreciaba a las masas como el elemento inerte que se opone al espíritu. La historia se reducía para él a la lucha de la autoconciencia crítica contra la masa.</p>
+      <p>Marx rompió con ese idealismo de la crítica: en <em>La sagrada familia</em> (1845), escrita con Engels, ridiculizó a Bauer y a su círculo —la «sagrada familia»— por convertir la crítica en un fin en sí mismo, separado de la acción y de los intereses materiales reales. Sin embargo, la deuda es enorme: de Bauer tomó Marx su incisiva, e incluso macabra, crítica de la religión, que le sirvió de modelo para su análisis de la política, de la economía y de todo lo demás. El estilo polémico y demoledor de Marx se forjó en esa escuela.</p>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <h4>La crítica pura de Bauer</h4>
+          <ul>
+            <li>La crítica es un fin en sí mismo, sin partido ni causa.</li>
+            <li>La historia es lucha de la autoconciencia contra la masa.</li>
+            <li>Las masas son el elemento inerte y despreciable.</li>
+            <li>Basta cambiar las ideas para cambiar el mundo.</li>
+          </ul>
+        </div>
+        <div class="tarjeta">
+          <h4>La práctica revolucionaria de Marx</h4>
+          <ul>
+            <li>La crítica sirve a una clase y a una transformación real.</li>
+            <li>La historia es lucha de clases, no de ideas contra masas.</li>
+            <li>Las masas trabajadoras son el sujeto de la historia.</li>
+            <li>Hay que cambiar las condiciones materiales, no sólo las ideas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tema-3" class="seccion">
+      <h2><span class="num">3</span> Ludwig Feuerbach</h2>
+      <p>Ludwig Feuerbach (1804-1872) dio el paso decisivo que Bauer no dio: invirtió a Hegel. En <em>La esencia del cristianismo</em> (1841) sostuvo que no es Dios quien crea al hombre, sino el hombre quien crea a Dios, proyectando en un ser imaginario su propia esencia: la razón, la voluntad y el amor infinitos que pertenecen a la especie humana. La religión es así la alienación del hombre, que se empobrece para enriquecer a su Dios; y la tarea de la filosofía es devolver al hombre lo que es suyo. Frente al idealismo hegeliano, Feuerbach proclamó un materialismo y un humanismo radicales: lo real no es la Idea, sino el hombre sensible, de carne y hueso, y la «filosofía del futuro» debe partir del hombre real y de la naturaleza.</p>
+      <p>El efecto sobre la juventud radical fue liberador. Engels lo recordó siempre: <em>La esencia del cristianismo</em> rompió el hechizo del sistema hegeliano y puso el materialismo de nuevo en el trono; Marx y Engels se hicieron feuerbachianos de inmediato. De Feuerbach tomó Marx la sistemática transformación de la filosofía de Hegel: rechazar la supremacía de la Idea y partir de un radical humanismo. Los <em>Manuscritos de 1844</em>, con su teoría de la alienación del trabajo, son impensables sin Feuerbach.</p>
+      <p>Pero el humanismo de Feuerbach es contemplativo y estático: su «hombre» es una esencia abstracta, igual en todas las épocas, sin historia, sin clases y sin práctica; y su materialismo sólo contempla el mundo, no lo transforma. Marx lo superó en las once <em>Tesis sobre Feuerbach</em> (1845): el hombre es el conjunto de sus relaciones sociales, la verdad se demuestra en la práctica, y la filosofía debe dejar de limitarse a interpretar.</p>
+      <div class="cita">
+        <blockquote>«Los filósofos no han hecho más que interpretar de diversos modos el mundo, de lo que se trata es de transformarlo».</blockquote>
+        <button type="button" class="boton" data-copiar-cita>Copiar cita</button>
+        <span class="aviso" aria-live="polite"></span>
+      </div>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <h4>Feuerbach</h4>
+          <ul>
+            <li>Dios es proyección de la esencia humana.</li>
+            <li>El hombre como ser genérico, esencia abstracta y eterna.</li>
+            <li>Materialismo contemplativo: mira el mundo, no lo cambia.</li>
+            <li>La liberación es un cambio de conciencia: reconocer la alienación.</li>
+          </ul>
+        </div>
+        <div class="tarjeta">
+          <h4>Marx</h4>
+          <ul>
+            <li>La religión nace de unas condiciones sociales invertidas.</li>
+            <li>El hombre es el conjunto de sus relaciones sociales, histórico.</li>
+            <li>Materialismo práctico: la verdad se prueba en la práctica.</li>
+            <li>La liberación exige transformar las condiciones materiales.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tema-4" class="seccion">
+      <h2><span class="num">4</span> Max Stirner</h2>
+      <p>Max Stirner (1806-1856), maestro de escuela berlinés y miembro del círculo de los «Libres», publicó en 1844 <em>El único y su propiedad</em>, el libro más negativo y disolvente de la izquierda hegeliana. Su egoísmo absoluto declara la guerra a toda «idea fija» que se ponga por encima del yo: Dios, el Estado, la ley, la moral, la humanidad e incluso el Hombre de Feuerbach son «fantasmas» o «espectros» que esclavizan al individuo si éste los toma en serio. El único no debe servir a ninguna causa: debe apropiarse del mundo, usarlo como su propiedad y reconocer como único derecho su propia fuerza.</p>
+      <p>Stirner llevó así la crítica joven-hegeliana hasta su última consecuencia: si Bauer disolvía la religión en la autoconciencia y Feuerbach disolvía a Dios en el Hombre, Stirner disuelve también al Hombre, último refugio sagrado. Su ataque obligó a todos a revisar sus posiciones: Feuerbach tuvo que defenderse, Hess lo criticó por convertir la sociedad en una guerra de todos contra todos, y sobre todo Marx se vio impulsado a superar el humanismo de Feuerbach, un tanto estático, y a pensar al individuo real, no como esencia abstracta ni como yo aislado, sino en sus relaciones sociales e históricas concretas.</p>
+      <p>La respuesta de Marx y Engels fue la parte más extensa de <em>La ideología alemana</em> (1845-1846), dedicada a demoler a Stirner —«San Max»— página a página. Allí nace la concepción materialista de la historia: no son las ideas las que hacen a los hombres, sino sus condiciones materiales de vida, la producción y las relaciones sociales. Stirner, el más negativo de todos los jóvenes hegelianos, prestó así a Marx el servicio involuntario de obligarlo a dar el paso decisivo.</p>
+    </section>
+
+    <section id="tema-5" class="seccion">
+      <h2><span class="num">5</span> Moses Hess</h2>
+      <p>Moses Hess (1812-1875), llamado el «rabino comunista», fue el primer propagador de las ideas comunistas en Alemania. Hijo de un industrial judío de Colonia, combinó como nadie las tres fuentes que luego se atribuirían al marxismo: la filosofía alemana de Hegel y Feuerbach, el socialismo francés y la economía política inglesa. Su idea de la acción y de la filosofía práctica, y su aplicación del concepto feuerbachiano de alienación al dinero y a la propiedad —el dinero como el Dios alienado del hombre, en su ensayo <em>Sobre la esencia del dinero</em>—, abrieron el camino para aplicar las ideas radicales en el campo de la economía.</p>
+      <p>Su influencia sobre el joven Marx y sobre Engels fue directa: Hess convirtió a Engels al comunismo en 1842 y empujó a Marx en su paso de la filosofía a la economía y al comunismo; colaboró en la <em>Gaceta Renana</em>, en los <em>Anales franco-alemanes</em> y hasta aportó un capítulo a <em>La ideología alemana</em>. Su catecismo comunista de 1844 anticipó incluso, en forma de preguntas y respuestas, el posterior <em>Manifiesto comunista</em>, y formuló antes que Marx el principio «de cada cual según su capacidad, a cada cual según su necesidad».</p>
+      <p>Pero el comunismo de Hess era ético y sentimental: se justificaba por el amor y la esencia humana de Feuerbach, no por la lucha de clases ni por la necesidad histórica; excluía la fuerza y predicaba contra el egoísmo. Es el «verdadero socialismo» que Marx y Engels criticaron duramente por predicar ideales morales en lugar de analizar la realidad. Hess y Marx se separaron hacia 1848, aunque Hess siguió siendo un firme defensor de Marx en la Primera Internacional.</p>
+    </section>
+
+    <section id="tema-6" class="seccion">
+      <h2><span class="num">6</span> Conclusiones de McLellan</h2>
+      <p>McLellan cierra el libro con una advertencia: mostrar las deudas específicas de Marx con sus contemporáneos no pretende disminuir la importancia ni siquiera la originalidad de sus doctrinas. Las ideas de cada persona son producto de su tiempo, y Marx, con su inteligencia excepcionalmente perceptiva, obtuvo un inmenso beneficio del contacto con los jóvenes hegelianos.</p>
+      <p>El balance es preciso. De Bauer tomó su incisiva, e incluso macabra, crítica de la religión, que le sirvió de modelo para su análisis de la política, de la economía, etcétera. De Feuerbach tomó una sistemática transformación de la filosofía de Hegel, rechazando la supremacía de la Idea hegeliana y partiendo de un radical humanismo. Stirner, el más negativo de todos los jóvenes hegelianos, impulsó a Marx a superar el humanismo de Feuerbach, un tanto estático. Por último, Hess, el primer propagador de las ideas comunistas en Alemania, abría el camino a la aplicación de las ideas radicales en el campo de la economía.</p>
+      <div class="cita">
+        <blockquote>«La demostración de estas influencias, e incluso deudas, no implica disminución alguna de la estatura intelectual de Marx. Por el contrario, sólo el conocimiento de la escena intelectual contemporánea y de los conceptos que le son peculiares permite una justa apreciación de tan complejo pensador».</blockquote>
+        <button type="button" class="boton" data-copiar-cita>Copiar cita</button>
+        <span class="aviso" aria-live="polite"></span>
+      </div>
+      <h3>Glosario mínimo</h3>
+      <div class="glosario">
+        <div class="termino"><strong>Jóvenes hegelianos</strong><span>La izquierda radical de la escuela de Hegel: crítica de la religión que se vuelve crítica política.</span></div>
+        <div class="termino"><strong>Doctorclub</strong><span>Círculo berlinés de jóvenes filósofos, con Bauer a la cabeza, al que se acercó el joven Marx.</span></div>
+        <div class="termino"><strong>Autoconciencia</strong><span>Para Bauer, el sujeto verdadero de la historia; la religión es su alienación.</span></div>
+        <div class="termino"><strong>Alienación</strong><span>El hombre proyecta su esencia en un ser extraño —Dios, el dinero— y se somete a su propia creación.</span></div>
+        <div class="termino"><strong>Ser genérico</strong><span>La esencia de la especie humana —razón, voluntad, amor— que Feuerbach opone a Dios.</span></div>
+        <div class="termino"><strong>El único</strong><span>El yo de Stirner, que no reconoce ninguna idea fija por encima de sí mismo.</span></div>
+        <div class="termino"><strong>Verdadero socialismo</strong><span>El socialismo ético y sentimental de Hess y los suyos, criticado por Marx y Engels.</span></div>
+        <div class="termino"><strong>Praxis</strong><span>La práctica transformadora: la verdad se demuestra cambiando el mundo, no sólo pensándolo.</span></div>
+      </div>
+    </section>
+
+    <section id="conclusion" class="seccion">
+      <h2><span class="num">✦</span> Conclusión</h2>
+      <p>El libro de McLellan reconstruye la escena intelectual en la que se formó Marx: una Alemania atrasada y represiva donde la filosofía era el campo de batalla, y un grupo de jóvenes discípulos de Hegel que llevaron la crítica de la religión hasta disolver, uno tras otro, a Dios, al Hombre y a toda idea fija. En ese clima Marx aprendió a criticar con Bauer, a invertir a Hegel con Feuerbach, a desconfiar de las esencias abstractas gracias a Stirner y a mirar hacia la economía y el comunismo con Hess.</p>
+      <p>Pero Marx no se quedó en ninguno: rompió con la crítica pura de Bauer, con el humanismo contemplativo de Feuerbach, con el egoísmo de Stirner y con el socialismo sentimental de Hess, y de esas rupturas nació el materialismo histórico. Conocer a los jóvenes hegelianos no empequeñece a Marx: muestra el suelo del que salió y la magnitud del paso que dio al pasar de interpretar el mundo a transformarlo.</p>
+    </section>
+  </article>
+
+  <section id="codigo" class="seccion codigo">
+    <h2><span class="num">⌘</span> Código separado</h2>
+    <p>Esta misma página en tres archivos —index.html, estilo.css y script.js— para verla, copiarla o descargarla y editarla a tu manera. La carpeta assets, con la portada, debe quedar junto a los tres archivos.</p>
+    <div class="pestanas" role="tablist" aria-label="Archivos del código">
+      <button type="button" role="tab" class="pestana activa" data-archivo="index.html" aria-selected="true">index.html</button>
+      <button type="button" role="tab" class="pestana" data-archivo="estilo.css" aria-selected="false">estilo.css</button>
+      <button type="button" role="tab" class="pestana" data-archivo="script.js" aria-selected="false">script.js</button>
+    </div>
+    <pre class="visor-codigo" id="visorCodigo" tabindex="0" aria-label="Código del archivo elegido"></pre>
+    <div class="acciones-codigo">
+      <button type="button" id="copiarCodigo" class="boton">Copiar index.html</button>
+      <button type="button" id="descargarCodigo" class="boton">Descargar index.html</button>
+      <span class="aviso" id="avisoCodigo" aria-live="polite"></span>
+    </div>
+    <p class="nota-codigo">Las pestañas muestran el código tal como se entrega; si editas los archivos descargados, tus cambios quedan en esos archivos. Para editar: título de la pestaña al principio de index.html, colores al principio de estilo.css y tamaño de letra en la variable --tamano. Guarda y refresca con F5; si algo se rompe, deshaz con Ctrl+Z.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Resumen de estudio de <em>Marx y los jóvenes hegelianos</em>, de David McLellan (1969).</p>
+  </footer>
+</main>
+
+<button type="button" id="volverArriba" title="Volver arriba" aria-label="Volver arriba" hidden>↑</button>
+
+<textarea id="codigo-index" hidden readonly aria-hidden="true" tabindex="-1">
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+&lt;link rel="icon" href="data:,">
+<title>McLellan, Marx y los jóvenes hegelianos — resumen</title>
+&lt;link rel="preconnect" href="https://fonts.googleapis.com">
+&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+&lt;link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+&lt;link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="progreso" aria-hidden="true"><div class="progreso-barra" id="barraProgreso"></div></div>
+
+<header class="barra" id="barraSuperior">
+  <details class="temas" id="menuTemas">
+    <summary>☰ Temas</summary>
+    <nav class="temas-panel" aria-label="Temas de la página">
+      <a href="#idea-central">Idea central</a>
+      <a href="#tema-1">1. Introducción: la escuela de Hegel se divide</a>
+      <a href="#tema-2">2. Bruno Bauer</a>
+      <a href="#tema-3">3. Ludwig Feuerbach</a>
+      <a href="#tema-4">4. Max Stirner</a>
+      <a href="#tema-5">5. Moses Hess</a>
+      <a href="#tema-6">6. Conclusiones de McLellan</a>
+      <a href="#conclusion">Conclusión</a>
+      <a href="#codigo">Código separado</a>
+    </nav>
+  </details>
+
+  <form class="buscador" id="formBuscar" role="search">
+    <label class="sr-only" for="campoBuscar">Buscar una palabra en el resumen</label>
+    <input id="campoBuscar" type="search" placeholder="Buscar palabra…" autocomplete="off">
+    <button type="submit">Buscar</button>
+    <span class="conteo" id="conteo" aria-live="polite"></span>
+    <button type="button" id="anterior" class="icono" title="Resultado anterior" aria-label="Resultado anterior" hidden>‹</button>
+    <button type="button" id="siguiente" class="icono" title="Resultado siguiente" aria-label="Resultado siguiente" hidden>›</button>
+    <button type="button" id="limpiar" class="icono" title="Limpiar búsqueda" aria-label="Limpiar búsqueda" hidden>✕</button>
+  </form>
+
+  <div class="controles">
+    <button type="button" id="letraMenos" title="Letra más pequeña" aria-label="Letra más pequeña">A−</button>
+    <button type="button" id="letraMas" title="Letra más grande" aria-label="Letra más grande">A+</button>
+    <button type="button" id="modoOscuro" title="Modo oscuro o claro" aria-label="Cambiar modo oscuro o claro">☾</button>
+  </div>
+</header>
+
+<main class="pagina">
+  <section class="portada">
+    <img src="assets/portada.webp" alt="Ilustración en grabado: a la izquierda el busto de Hegel en un salón universitario con profesores solemnes; en el centro jóvenes filósofos de los años 1840 debaten en una mesa de café cubierta de libros y periódicos; a la derecha un joven Marx, de espaldas y con libros bajo el brazo, camina hacia una multitud de obreros y las chimeneas de las fábricas, todo bajo un gran sol rojo sobre Berlín">
+    <p class="autor">David McLellan</p>
+    <h1>Marx y los jóvenes hegelianos</h1>
+    <p class="subtitulo">Resumen del libro publicado en 1969 (<em>The Young Hegelians and Karl Marx</em>) · Edición de Martínez Roca, 1971, 179 páginas</p>
+    <blockquote class="epigrafe">
+      <p>«Sólo el conocimiento de la escena intelectual contemporánea y de los conceptos que le son peculiares permite una justa apreciación de tan complejo pensador».</p>
+      <cite>— McLellan, en las conclusiones del libro</cite>
+    </blockquote>
+  </section>
+
+  <article id="contenido">
+    <section id="idea-central" class="seccion">
+      <h2><span class="num">✦</span> Idea central</h2>
+      <div class="idea">
+        <p id="textoIdea">El pensamiento de Marx no nació de la nada: se formó en el clima intelectual de los jóvenes hegelianos, los discípulos radicales de Hegel que en la Alemania de los años 1830 y 1840 llevaron la crítica de la religión hasta la crítica política. De cada uno de ellos Marx tomó algo decisivo —de Bauer el modelo de la crítica, de Feuerbach la inversión materialista de Hegel, de Stirner el impulso para superar el humanismo abstracto y de Hess el camino hacia la economía y el comunismo— y todo ello lo transformó y lo superó. Mostrar esas deudas no disminuye su originalidad: sólo conociendo la escena intelectual de su juventud se aprecia justamente a Marx.</p>
+        <button type="button" id="copiarIdea" class="boton">Copiar idea central</button>
+        <span class="aviso" id="avisoIdea" aria-live="polite"></span>
+      </div>
+
+      <div class="cifras" aria-label="Datos clave del libro">
+        <div class="cifra"><strong>1831</strong><span>muere Hegel y su escuela empieza a dividirse</span></div>
+        <div class="cifra"><strong>1835</strong><span><em>La vida de Jesús</em> de Strauss pone en crisis la teología</span></div>
+        <div class="cifra"><strong>4 figuras</strong><span>Bauer, Feuerbach, Stirner y Hess, un capítulo para cada uno</span></div>
+        <div class="cifra"><strong>1845</strong><span>Marx rompe con todos: <em>La sagrada familia</em> y las <em>Tesis sobre Feuerbach</em></span></div>
+      </div>
+
+      <h3>Índice</h3>
+      <ol class="indice">
+        <li><a href="#tema-1">Introducción: la escuela de Hegel se divide</a></li>
+        <li><a href="#tema-2">Bruno Bauer</a></li>
+        <li><a href="#tema-3">Ludwig Feuerbach</a></li>
+        <li><a href="#tema-4">Max Stirner</a></li>
+        <li><a href="#tema-5">Moses Hess</a></li>
+        <li><a href="#tema-6">Conclusiones de McLellan</a></li>
+        <li><a href="#conclusion">Conclusión</a></li>
+      </ol>
+
+      <h3>El esquema del libro en una cadena</h3>
+      <div class="cadena" aria-label="Esquema: de Hegel a Marx pasando por los jóvenes hegelianos">
+        <div class="eslabon"><strong>Hegel</strong><span>La filosofía definitiva; muere en 1831 y su escuela se divide</span></div>
+        <div class="flecha" aria-hidden="true">→</div>
+        <div class="eslabon"><strong>Jóvenes hegelianos</strong><span>La izquierda radical: crítica de la religión que se vuelve crítica política</span></div>
+        <div class="flecha" aria-hidden="true">→</div>
+        <div class="eslabon"><strong>Bauer · Feuerbach · Stirner · Hess</strong><span>Crítica, materialismo, individuo y comunismo</span></div>
+        <div class="flecha" aria-hidden="true">→</div>
+        <div class="eslabon"><strong>Marx</strong><span>Toma de cada uno lo decisivo, lo transforma y los supera a todos</span></div>
+      </div>
+      <p>Todo el libro sigue esa cadena: McLellan invierte los términos habituales y estudia primero a los contemporáneos de Marx por sí mismos, convencido de que así se comprende mejor la génesis de las ideas de Marx y el clima intelectual de su juventud.</p>
+    </section>
+
+    <section id="tema-1" class="seccion">
+      <h2><span class="num">1</span> Introducción: la escuela de Hegel se divide</h2>
+      <p>En los años siguientes a la muerte de Hegel, en 1831, sus discípulos presentaron un frente unido: la filosofía de Hegel parecía la filosofía definitiva, contaba con el apoyo del ministro de Cultura prusiano y sólo quedaba desarrollar sus implicaciones. Pero la ambigüedad del maestro en materia de religión —¿era panteísta?, ¿creía en la inmortalidad del alma y en un Dios personal?— hizo inevitables las diferencias. La ruptura se hizo evidente en 1835 con <em>La vida de Jesús</em> de David Friedrich Strauss, que trató los relatos evangélicos no como historia ni como símbolos especulativos, sino como mitos nacidos de la conciencia colectiva del pueblo. El efecto fue inmediato y profundo: fue Strauss quien dividió la escuela, a la manera del Parlamento francés, en derecha, centro e izquierda.</p>
+      <p>La derecha —los viejos hegelianos— defendía la reconciliación de filosofía y religión y el orden existente. La izquierda —los jóvenes hegelianos— sacó las consecuencias radicales: si la religión es obra humana, también lo son las instituciones que se apoyan en ella. En la Alemania atrasada, fragmentada y represiva de Federico Guillermo IV, sin vida política libre, la crítica de la religión se convirtió en la forma posible de la crítica política: atacar a la Iglesia era atacar al Estado prusiano que se legitimaba con ella. Sus órganos fueron los <em>Anales de Halle</em> y luego los <em>Anales Alemanes</em> de Arnold Ruge, perseguidos por la censura hasta su supresión.</p>
+      <p>El centro de la agitación berlinesa fue el Doctorclub, el círculo de jóvenes doctores en filosofía que se reunía en los cafés de Berlín, con Bruno Bauer como figura dominante. Carlos Marx, que llegó a Berlín en 1836 a estudiar Derecho, abandonó pronto la poesía y el derecho por la filosofía de Hegel y se acercó al Doctorclub, donde se ganó fama de pensador temible. En 1841 defendió su tesis doctoral sobre la diferencia entre la filosofía de la naturaleza de Demócrito y la de Epicuro, ya con un tono abiertamente ateo y rebelde. Pero Marx nunca fue un joven hegeliano más: desde el principio empujaba la crítica más allá de la filosofía, hacia la política real, y su ruptura con el idealismo del grupo fue cuestión de pocos años.</p>
+    </section>
+
+    <section id="tema-2" class="seccion">
+      <h2><span class="num">2</span> Bruno Bauer</h2>
+      <p>Bruno Bauer (1809-1882) empezó como teólogo hegeliano ortodoxo y defensor de la reconciliación entre filosofía y religión, y acabó como el ateo más militante de la izquierda hegeliana. Su crítica de los evangelios —la <em>Crítica de la historia evangélica de los sinópticos</em> (1841-1842)— sostenía que los evangelios no son mito colectivo, como decía Strauss, ni historia, sino invención literaria consciente de sus autores. Para Bauer, la religión es la alienación de la autoconciencia humana: el hombre proyecta su propia esencia en un Dios extraño y luego se somete a su propia creación. Liberar a la autoconciencia de esa alienación era, para él, la tarea de la crítica.</p>
+      <p>Bauer fue el maestro y amigo íntimo del joven Marx: lo animó a doctorarse, proyectó con él una revista atea y una cátedra en Bonn que la reacción prusiana frustró al destituir a Bauer de su puesto universitario en 1842. Marx colaboró en sus empresas y compartió su radicalismo. Pero Bauer se fue encerrando en la «crítica pura»: la crítica ya no debía servir a ningún partido ni a ninguna causa práctica, y despreciaba a las masas como el elemento inerte que se opone al espíritu. La historia se reducía para él a la lucha de la autoconciencia crítica contra la masa.</p>
+      <p>Marx rompió con ese idealismo de la crítica: en <em>La sagrada familia</em> (1845), escrita con Engels, ridiculizó a Bauer y a su círculo —la «sagrada familia»— por convertir la crítica en un fin en sí mismo, separado de la acción y de los intereses materiales reales. Sin embargo, la deuda es enorme: de Bauer tomó Marx su incisiva, e incluso macabra, crítica de la religión, que le sirvió de modelo para su análisis de la política, de la economía y de todo lo demás. El estilo polémico y demoledor de Marx se forjó en esa escuela.</p>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <h4>La crítica pura de Bauer</h4>
+          <ul>
+            <li>La crítica es un fin en sí mismo, sin partido ni causa.</li>
+            <li>La historia es lucha de la autoconciencia contra la masa.</li>
+            <li>Las masas son el elemento inerte y despreciable.</li>
+            <li>Basta cambiar las ideas para cambiar el mundo.</li>
+          </ul>
+        </div>
+        <div class="tarjeta">
+          <h4>La práctica revolucionaria de Marx</h4>
+          <ul>
+            <li>La crítica sirve a una clase y a una transformación real.</li>
+            <li>La historia es lucha de clases, no de ideas contra masas.</li>
+            <li>Las masas trabajadoras son el sujeto de la historia.</li>
+            <li>Hay que cambiar las condiciones materiales, no sólo las ideas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tema-3" class="seccion">
+      <h2><span class="num">3</span> Ludwig Feuerbach</h2>
+      <p>Ludwig Feuerbach (1804-1872) dio el paso decisivo que Bauer no dio: invirtió a Hegel. En <em>La esencia del cristianismo</em> (1841) sostuvo que no es Dios quien crea al hombre, sino el hombre quien crea a Dios, proyectando en un ser imaginario su propia esencia: la razón, la voluntad y el amor infinitos que pertenecen a la especie humana. La religión es así la alienación del hombre, que se empobrece para enriquecer a su Dios; y la tarea de la filosofía es devolver al hombre lo que es suyo. Frente al idealismo hegeliano, Feuerbach proclamó un materialismo y un humanismo radicales: lo real no es la Idea, sino el hombre sensible, de carne y hueso, y la «filosofía del futuro» debe partir del hombre real y de la naturaleza.</p>
+      <p>El efecto sobre la juventud radical fue liberador. Engels lo recordó siempre: <em>La esencia del cristianismo</em> rompió el hechizo del sistema hegeliano y puso el materialismo de nuevo en el trono; Marx y Engels se hicieron feuerbachianos de inmediato. De Feuerbach tomó Marx la sistemática transformación de la filosofía de Hegel: rechazar la supremacía de la Idea y partir de un radical humanismo. Los <em>Manuscritos de 1844</em>, con su teoría de la alienación del trabajo, son impensables sin Feuerbach.</p>
+      <p>Pero el humanismo de Feuerbach es contemplativo y estático: su «hombre» es una esencia abstracta, igual en todas las épocas, sin historia, sin clases y sin práctica; y su materialismo sólo contempla el mundo, no lo transforma. Marx lo superó en las once <em>Tesis sobre Feuerbach</em> (1845): el hombre es el conjunto de sus relaciones sociales, la verdad se demuestra en la práctica, y la filosofía debe dejar de limitarse a interpretar.</p>
+      <div class="cita">
+        <blockquote>«Los filósofos no han hecho más que interpretar de diversos modos el mundo, de lo que se trata es de transformarlo».</blockquote>
+        <button type="button" class="boton" data-copiar-cita>Copiar cita</button>
+        <span class="aviso" aria-live="polite"></span>
+      </div>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <h4>Feuerbach</h4>
+          <ul>
+            <li>Dios es proyección de la esencia humana.</li>
+            <li>El hombre como ser genérico, esencia abstracta y eterna.</li>
+            <li>Materialismo contemplativo: mira el mundo, no lo cambia.</li>
+            <li>La liberación es un cambio de conciencia: reconocer la alienación.</li>
+          </ul>
+        </div>
+        <div class="tarjeta">
+          <h4>Marx</h4>
+          <ul>
+            <li>La religión nace de unas condiciones sociales invertidas.</li>
+            <li>El hombre es el conjunto de sus relaciones sociales, histórico.</li>
+            <li>Materialismo práctico: la verdad se prueba en la práctica.</li>
+            <li>La liberación exige transformar las condiciones materiales.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tema-4" class="seccion">
+      <h2><span class="num">4</span> Max Stirner</h2>
+      <p>Max Stirner (1806-1856), maestro de escuela berlinés y miembro del círculo de los «Libres», publicó en 1844 <em>El único y su propiedad</em>, el libro más negativo y disolvente de la izquierda hegeliana. Su egoísmo absoluto declara la guerra a toda «idea fija» que se ponga por encima del yo: Dios, el Estado, la ley, la moral, la humanidad e incluso el Hombre de Feuerbach son «fantasmas» o «espectros» que esclavizan al individuo si éste los toma en serio. El único no debe servir a ninguna causa: debe apropiarse del mundo, usarlo como su propiedad y reconocer como único derecho su propia fuerza.</p>
+      <p>Stirner llevó así la crítica joven-hegeliana hasta su última consecuencia: si Bauer disolvía la religión en la autoconciencia y Feuerbach disolvía a Dios en el Hombre, Stirner disuelve también al Hombre, último refugio sagrado. Su ataque obligó a todos a revisar sus posiciones: Feuerbach tuvo que defenderse, Hess lo criticó por convertir la sociedad en una guerra de todos contra todos, y sobre todo Marx se vio impulsado a superar el humanismo de Feuerbach, un tanto estático, y a pensar al individuo real, no como esencia abstracta ni como yo aislado, sino en sus relaciones sociales e históricas concretas.</p>
+      <p>La respuesta de Marx y Engels fue la parte más extensa de <em>La ideología alemana</em> (1845-1846), dedicada a demoler a Stirner —«San Max»— página a página. Allí nace la concepción materialista de la historia: no son las ideas las que hacen a los hombres, sino sus condiciones materiales de vida, la producción y las relaciones sociales. Stirner, el más negativo de todos los jóvenes hegelianos, prestó así a Marx el servicio involuntario de obligarlo a dar el paso decisivo.</p>
+    </section>
+
+    <section id="tema-5" class="seccion">
+      <h2><span class="num">5</span> Moses Hess</h2>
+      <p>Moses Hess (1812-1875), llamado el «rabino comunista», fue el primer propagador de las ideas comunistas en Alemania. Hijo de un industrial judío de Colonia, combinó como nadie las tres fuentes que luego se atribuirían al marxismo: la filosofía alemana de Hegel y Feuerbach, el socialismo francés y la economía política inglesa. Su idea de la acción y de la filosofía práctica, y su aplicación del concepto feuerbachiano de alienación al dinero y a la propiedad —el dinero como el Dios alienado del hombre, en su ensayo <em>Sobre la esencia del dinero</em>—, abrieron el camino para aplicar las ideas radicales en el campo de la economía.</p>
+      <p>Su influencia sobre el joven Marx y sobre Engels fue directa: Hess convirtió a Engels al comunismo en 1842 y empujó a Marx en su paso de la filosofía a la economía y al comunismo; colaboró en la <em>Gaceta Renana</em>, en los <em>Anales franco-alemanes</em> y hasta aportó un capítulo a <em>La ideología alemana</em>. Su catecismo comunista de 1844 anticipó incluso, en forma de preguntas y respuestas, el posterior <em>Manifiesto comunista</em>, y formuló antes que Marx el principio «de cada cual según su capacidad, a cada cual según su necesidad».</p>
+      <p>Pero el comunismo de Hess era ético y sentimental: se justificaba por el amor y la esencia humana de Feuerbach, no por la lucha de clases ni por la necesidad histórica; excluía la fuerza y predicaba contra el egoísmo. Es el «verdadero socialismo» que Marx y Engels criticaron duramente por predicar ideales morales en lugar de analizar la realidad. Hess y Marx se separaron hacia 1848, aunque Hess siguió siendo un firme defensor de Marx en la Primera Internacional.</p>
+    </section>
+
+    <section id="tema-6" class="seccion">
+      <h2><span class="num">6</span> Conclusiones de McLellan</h2>
+      <p>McLellan cierra el libro con una advertencia: mostrar las deudas específicas de Marx con sus contemporáneos no pretende disminuir la importancia ni siquiera la originalidad de sus doctrinas. Las ideas de cada persona son producto de su tiempo, y Marx, con su inteligencia excepcionalmente perceptiva, obtuvo un inmenso beneficio del contacto con los jóvenes hegelianos.</p>
+      <p>El balance es preciso. De Bauer tomó su incisiva, e incluso macabra, crítica de la religión, que le sirvió de modelo para su análisis de la política, de la economía, etcétera. De Feuerbach tomó una sistemática transformación de la filosofía de Hegel, rechazando la supremacía de la Idea hegeliana y partiendo de un radical humanismo. Stirner, el más negativo de todos los jóvenes hegelianos, impulsó a Marx a superar el humanismo de Feuerbach, un tanto estático. Por último, Hess, el primer propagador de las ideas comunistas en Alemania, abría el camino a la aplicación de las ideas radicales en el campo de la economía.</p>
+      <div class="cita">
+        <blockquote>«La demostración de estas influencias, e incluso deudas, no implica disminución alguna de la estatura intelectual de Marx. Por el contrario, sólo el conocimiento de la escena intelectual contemporánea y de los conceptos que le son peculiares permite una justa apreciación de tan complejo pensador».</blockquote>
+        <button type="button" class="boton" data-copiar-cita>Copiar cita</button>
+        <span class="aviso" aria-live="polite"></span>
+      </div>
+      <h3>Glosario mínimo</h3>
+      <div class="glosario">
+        <div class="termino"><strong>Jóvenes hegelianos</strong><span>La izquierda radical de la escuela de Hegel: crítica de la religión que se vuelve crítica política.</span></div>
+        <div class="termino"><strong>Doctorclub</strong><span>Círculo berlinés de jóvenes filósofos, con Bauer a la cabeza, al que se acercó el joven Marx.</span></div>
+        <div class="termino"><strong>Autoconciencia</strong><span>Para Bauer, el sujeto verdadero de la historia; la religión es su alienación.</span></div>
+        <div class="termino"><strong>Alienación</strong><span>El hombre proyecta su esencia en un ser extraño —Dios, el dinero— y se somete a su propia creación.</span></div>
+        <div class="termino"><strong>Ser genérico</strong><span>La esencia de la especie humana —razón, voluntad, amor— que Feuerbach opone a Dios.</span></div>
+        <div class="termino"><strong>El único</strong><span>El yo de Stirner, que no reconoce ninguna idea fija por encima de sí mismo.</span></div>
+        <div class="termino"><strong>Verdadero socialismo</strong><span>El socialismo ético y sentimental de Hess y los suyos, criticado por Marx y Engels.</span></div>
+        <div class="termino"><strong>Praxis</strong><span>La práctica transformadora: la verdad se demuestra cambiando el mundo, no sólo pensándolo.</span></div>
+      </div>
+    </section>
+
+    <section id="conclusion" class="seccion">
+      <h2><span class="num">✦</span> Conclusión</h2>
+      <p>El libro de McLellan reconstruye la escena intelectual en la que se formó Marx: una Alemania atrasada y represiva donde la filosofía era el campo de batalla, y un grupo de jóvenes discípulos de Hegel que llevaron la crítica de la religión hasta disolver, uno tras otro, a Dios, al Hombre y a toda idea fija. En ese clima Marx aprendió a criticar con Bauer, a invertir a Hegel con Feuerbach, a desconfiar de las esencias abstractas gracias a Stirner y a mirar hacia la economía y el comunismo con Hess.</p>
+      <p>Pero Marx no se quedó en ninguno: rompió con la crítica pura de Bauer, con el humanismo contemplativo de Feuerbach, con el egoísmo de Stirner y con el socialismo sentimental de Hess, y de esas rupturas nació el materialismo histórico. Conocer a los jóvenes hegelianos no empequeñece a Marx: muestra el suelo del que salió y la magnitud del paso que dio al pasar de interpretar el mundo a transformarlo.</p>
+    </section>
+  </article>
+
+  <section id="codigo" class="seccion codigo">
+    <h2><span class="num">⌘</span> Código separado</h2>
+    <p>Esta misma página en tres archivos —index.html, estilo.css y script.js— para verla, copiarla o descargarla y editarla a tu manera. La carpeta assets, con la portada, debe quedar junto a los tres archivos.</p>
+    <div class="pestanas" role="tablist" aria-label="Archivos del código">
+      <button type="button" role="tab" class="pestana activa" data-archivo="index.html" aria-selected="true">index.html</button>
+      <button type="button" role="tab" class="pestana" data-archivo="estilo.css" aria-selected="false">estilo.css</button>
+      <button type="button" role="tab" class="pestana" data-archivo="script.js" aria-selected="false">script.js</button>
+    </div>
+    <pre class="visor-codigo" id="visorCodigo" tabindex="0" aria-label="Código del archivo elegido"></pre>
+    <div class="acciones-codigo">
+      <button type="button" id="copiarCodigo" class="boton">Copiar index.html</button>
+      <button type="button" id="descargarCodigo" class="boton">Descargar index.html</button>
+      <span class="aviso" id="avisoCodigo" aria-live="polite"></span>
+    </div>
+    <p class="nota-codigo">Las pestañas muestran el código tal como se entrega; si editas los archivos descargados, tus cambios quedan en esos archivos. Para editar: título de la pestaña al principio de index.html, colores al principio de estilo.css y tamaño de letra en la variable --tamano. Guarda y refresca con F5; si algo se rompe, deshaz con Ctrl+Z.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Resumen de estudio de <em>Marx y los jóvenes hegelianos</em>, de David McLellan (1969).</p>
+  </footer>
+</main>
+
+<button type="button" id="volverArriba" title="Volver arriba" aria-label="Volver arriba" hidden>↑</button>
+
+&lt;script src="script.js" defer><\/script>
+</body>
+</html>
+</textarea>
+<textarea id="codigo-estilo" hidden readonly aria-hidden="true" tabindex="-1">
+/* ====== Colores y tamaño de letra: edita aquí ====== */
+:root {
+  --fondo: #f4f1e8;
+  --superficie: #ffffff;
+  --superficie-2: #f1ecdd;
+  --tinta: #221d16;
+  --tinta-suave: #5d5546;
+  --rojo: #274472;
+  --rojo-suave: #dfe7f2;
+  --ocre: #a8740f;
+  --verde: #33543a;
+  --borde: #ded4bd;
+  --resaltado: #ffe08a;
+  --resaltado-activo: #ffb340;
+  --tamano: 1.125rem;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    --fondo: #171410;
+    --superficie: #211d17;
+    --superficie-2: #2a251c;
+    --tinta: #ece4d2;
+    --tinta-suave: #b5a98f;
+    --rojo: #8fb3e8;
+    --rojo-suave: #1d2a3d;
+    --ocre: #dfa94e;
+    --verde: #93c69d;
+    --borde: #3e382b;
+    --resaltado: #7a5c14;
+    --resaltado-activo: #b97d14;
+    color-scheme: dark;
+  }
+}
+:root[data-tema="oscuro"] {
+  --fondo: #171410;
+  --superficie: #211d17;
+  --superficie-2: #2a251c;
+  --tinta: #ece4d2;
+  --tinta-suave: #b5a98f;
+  --rojo: #8fb3e8;
+  --rojo-suave: #1d2a3d;
+  --ocre: #dfa94e;
+  --verde: #93c69d;
+  --borde: #3e382b;
+  --resaltado: #7a5c14;
+  --resaltado-activo: #b97d14;
+  color-scheme: dark;
+}
+
+/* ====== Base ====== */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+button, summary, input { min-height: 2.5rem; font: inherit; }
+button { cursor: pointer; }
+
+/* ====== Barra de progreso y barra superior ====== */
+.progreso {
+  position: fixed; top: 0; left: 0; right: 0; height: 4px;
+  background: transparent; z-index: 60;
+}
+.progreso-barra { height: 100%; width: 0; background: var(--rojo); }
+.barra {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
+  padding: 0.55rem 0.8rem;
+  background: var(--superficie);
+  border-bottom: 2px solid var(--borde);
+}
+.temas { position: relative; }
+.temas summary {
+  list-style: none; cursor: pointer; font-weight: 700;
+  padding: 0.45rem 0.9rem; border: 2px solid var(--rojo);
+  border-radius: 999px; color: var(--rojo); background: var(--superficie);
+  display: flex; align-items: center;
+}
+.temas summary::-webkit-details-marker { display: none; }
+.temas-panel {
+  position: absolute; top: calc(100% + 0.5rem); left: 0;
+  min-width: 17rem; max-width: 86vw;
+  background: var(--superficie); border: 2px solid var(--borde);
+  border-radius: 0.9rem; padding: 0.5rem;
+  box-shadow: 0 14px 34px rgba(0,0,0,0.22);
+  display: flex; flex-direction: column;
+}
+.temas-panel a {
+  color: var(--tinta); text-decoration: none; font-weight: 600;
+  padding: 0.55rem 0.7rem; border-radius: 0.6rem;
+}
+.temas-panel a:hover, .temas-panel a:focus { background: var(--superficie-2); }
+.buscador {
+  display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center;
+  flex: 1 1 16rem;
+}
+.buscador input {
+  flex: 1 1 9rem; min-width: 0;
+  padding: 0.45rem 0.8rem; border-radius: 999px;
+  border: 2px solid var(--borde);
+  background: var(--fondo); color: var(--tinta);
+}
+.buscador button, .controles button {
+  border: 2px solid var(--borde); background: var(--superficie-2);
+  color: var(--tinta); border-radius: 999px;
+  padding: 0.4rem 0.85rem; font-weight: 700;
+}
+.buscador .icono { padding: 0.4rem 0.65rem; }
+.conteo { color: var(--tinta-suave); font-size: 0.92rem; font-weight: 600; }
+.controles { display: flex; gap: 0.4rem; margin-left: auto; }
+
+/* ====== Página y portada ====== */
+.pagina { max-width: 52rem; margin: 0 auto; padding: 1rem 1.1rem 3rem; }
+.portada { text-align: center; padding-top: 0.6rem; }
+.portada img {
+  width: 100%; height: auto; display: block;
+  border-radius: 1rem; border: 2px solid var(--borde);
+}
+.autor {
+  margin: 1.4rem 0 0.2rem; font-weight: 800; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--rojo); font-size: 0.95rem;
+}
+.portada h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(1.9rem, 6vw, 3rem); line-height: 1.15;
+  margin: 0.2rem 0 0.6rem;
+}
+.subtitulo { color: var(--tinta-suave); margin: 0 auto; max-width: 38rem; }
+.epigrafe {
+  margin: 1.4rem auto 0; max-width: 36rem;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.2rem; font-style: italic;
+}
+.epigrafe p { margin: 0 0 0.3rem; }
+.epigrafe cite { font-size: 0.95rem; color: var(--tinta-suave); font-style: normal; }
+
+/* ====== Secciones y texto ====== */
+.seccion { margin-top: 2.6rem; scroll-margin-top: 6.5rem; }
+.seccion h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(1.5rem, 4.5vw, 2rem); line-height: 1.25;
+  margin: 0 0 0.9rem; display: flex; gap: 0.7rem; align-items: baseline;
+}
+.num {
+  flex: none; width: 2.3rem; height: 2.3rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--rojo); color: #fff; border-radius: 50%;
+  font-family: "Archivo", sans-serif; font-size: 1.15rem; font-weight: 800;
+  transform: translateY(0.35rem);
+}
+.seccion h3 { margin: 1.6rem 0 0.6rem; font-size: 1.15rem; }
+#contenido p, .codigo > p {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: var(--tamano); line-height: 1.75; margin: 0 0 1rem;
+}
+#contenido a { color: var(--rojo); font-weight: 600; }
+.idea {
+  background: var(--rojo-suave); border: 2px solid var(--rojo);
+  border-radius: 1rem; padding: 1.1rem 1.2rem 0.6rem;
+}
+.boton {
+  border: 2px solid var(--rojo); background: var(--rojo); color: #fff;
+  border-radius: 999px; padding: 0.45rem 1rem; font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+.aviso { margin-left: 0.6rem; color: var(--verde); font-weight: 700; }
+
+/* ====== Cifras e índice ====== */
+.cifras {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.8rem; margin: 1.4rem 0;
+}
+.cifra {
+  background: var(--superficie); border: 2px solid var(--borde);
+  border-radius: 0.9rem; padding: 0.9rem 1rem;
+  display: flex; flex-direction: column; gap: 0.25rem;
+}
+.cifra strong {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.5rem; color: var(--rojo); line-height: 1.15;
+}
+.cifra span { color: var(--tinta-suave); font-size: 0.95rem; line-height: 1.45; }
+.indice { padding-left: 1.4rem; margin: 0.4rem 0 0; }
+.indice li { margin-bottom: 0.45rem; font-size: 1.05rem; }
+.indice a { text-decoration: none; }
+.indice a:hover { text-decoration: underline; }
+
+/* ====== Esquema en cadena ====== */
+.cadena {
+  display: flex; flex-wrap: wrap; align-items: stretch; gap: 0.45rem;
+  margin: 1.2rem 0;
+}
+.eslabon {
+  flex: 1 1 8.5rem; background: var(--superficie);
+  border: 2px solid var(--ocre); border-radius: 0.9rem;
+  padding: 0.8rem 0.9rem; text-align: center;
+  display: flex; flex-direction: column; gap: 0.3rem; justify-content: center;
+}
+.eslabon strong { font-size: 1.02rem; line-height: 1.3; }
+.eslabon span { color: var(--tinta-suave); font-size: 0.9rem; line-height: 1.45; }
+.flecha {
+  align-self: center; font-size: 1.4rem; font-weight: 800; color: var(--rojo);
+}
+
+/* ====== Línea de formas de familia ====== */
+.linea { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.8rem; margin: 1.2rem 0; }
+.paso {
+  background: var(--superficie-2); border-top: 5px solid var(--verde);
+  border-radius: 0 0 0.9rem 0.9rem; padding: 0.9rem 1rem;
+}
+.paso strong { display: block; margin-bottom: 0.3rem; }
+.paso span { color: var(--tinta-suave); font-size: 0.95rem; line-height: 1.5; display: block; }
+
+/* ====== Tarjetas de comparación ====== */
+.tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; margin: 1.2rem 0; }
+.tarjeta {
+  background: var(--superficie); border: 2px solid var(--borde);
+  border-radius: 1rem; padding: 1rem 1.1rem;
+}
+.tarjeta h4 { margin: 0 0 0.6rem; font-size: 1.08rem; color: var(--rojo); }
+.tarjeta ul { margin: 0; padding-left: 1.15rem; }
+.tarjeta li { margin-bottom: 0.45rem; line-height: 1.55; }
+@media (max-width: 38rem) { .tarjetas { grid-template-columns: 1fr; } }
+
+/* ====== Citas destacadas ====== */
+.cita {
+  margin: 1.4rem 0; padding: 1.1rem 1.2rem 0.4rem;
+  background: var(--superficie); border: 2px solid var(--borde);
+  border-radius: 1rem;
+}
+.cita blockquote {
+  margin: 0 0 0.6rem;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: calc(var(--tamano) * 1.12); font-style: italic; line-height: 1.6;
+}
+.cita .boton { background: var(--superficie); color: var(--rojo); }
+
+/* ====== Glosario ====== */
+.glosario { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.8rem; margin: 1.2rem 0; }
+.termino {
+  background: var(--superficie); border: 2px solid var(--borde);
+  border-radius: 0.9rem; padding: 0.9rem 1rem;
+}
+.termino strong { color: var(--verde); display: block; margin-bottom: 0.3rem; }
+.termino span { color: var(--tinta-suave); font-size: 0.96rem; line-height: 1.55; display: block; }
+
+/* ====== Código separado ====== */
+.pestanas { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.pestana {
+  border: 2px solid var(--borde); border-bottom: none;
+  background: var(--superficie-2); color: var(--tinta);
+  border-radius: 0.7rem 0.7rem 0 0; padding: 0.5rem 1rem; font-weight: 700;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+.pestana.activa { background: var(--superficie); color: var(--rojo); border-color: var(--rojo); }
+.visor-codigo {
+  margin: 0; max-height: 26rem; overflow: auto;
+  background: var(--superficie); border: 2px solid var(--borde);
+  border-radius: 0 0.8rem 0.8rem 0.8rem;
+  padding: 1rem; font-size: 0.85rem; line-height: 1.55;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.acciones-codigo {
+  display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
+  margin-top: 0.8rem;
+}
+.nota-codigo { color: var(--tinta-suave); font-size: 0.98rem !important; }
+
+.pie {
+  margin-top: 3rem; padding-top: 1.2rem;
+  border-top: 2px solid var(--borde); color: var(--tinta-suave);
+  text-align: center;
+}
+
+/* ====== Resaltado del buscador y volver arriba ====== */
+mark { background: var(--resaltado); color: inherit; border-radius: 0.2rem; padding: 0 0.1rem; }
+mark.activo { background: var(--resaltado-activo); }
+#volverArriba {
+  position: fixed; right: 1rem;
+  bottom: calc(1rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+  width: 3rem; height: 3rem; border-radius: 50%;
+  border: 2px solid var(--rojo);
+  background: var(--superficie); color: var(--rojo);
+  font-size: 1.4rem; font-weight: 800;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+  z-index: 50;
+}
+#volverArriba[hidden] { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+@media print {
+  .barra, .progreso, #volverArriba, .codigo { display: none; }
+}
+@media (max-width: 43.99rem) {
+  .buscador { order: 3; flex-basis: 100%; }
+  .controles { order: 2; }
+}
+</textarea>
+<textarea id="codigo-script" hidden readonly aria-hidden="true" tabindex="-1">
+// ====== El origen de la familia, la propiedad privada y el Estado — resumen ======
+// Buscador, modo oscuro, tamaño de letra, progreso y código separado.
+
+(function () {
+  "use strict";
+
+  // ---------- Barra de progreso y botón volver arriba ----------
+  var barraProgreso = document.getElementById("barraProgreso");
+  var volverArriba = document.getElementById("volverArriba");
+
+  function alDesplazar() {
+    var alto = document.documentElement.scrollHeight - window.innerHeight;
+    var avance = alto > 0 ? (window.scrollY / alto) * 100 : 0;
+    barraProgreso.style.width = avance + "%";
+    volverArriba.hidden = window.scrollY <= 600;
+  }
+  window.addEventListener("scroll", alDesplazar, { passive: true });
+  window.addEventListener("resize", alDesplazar);
+  alDesplazar();
+
+  volverArriba.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  // ---------- Menú Temas: se cierra al elegir ----------
+  var menuTemas = document.getElementById("menuTemas");
+  menuTemas.querySelectorAll("a").forEach(function (enlace) {
+    enlace.addEventListener("click", function () { menuTemas.removeAttribute("open"); });
+  });
+  document.addEventListener("click", function (e) {
+    if (menuTemas.open && !menuTemas.contains(e.target)) menuTemas.removeAttribute("open");
+  });
+
+  // ---------- Modo oscuro ----------
+  var botonTema = document.getElementById("modoOscuro");
+  function temaActual() {
+    var puesto = document.documentElement.getAttribute("data-tema");
+    if (puesto) return puesto;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "oscuro" : "claro";
+  }
+  function pintarBotonTema() {
+    botonTema.textContent = temaActual() === "oscuro" ? "☀" : "☾";
+  }
+  botonTema.addEventListener("click", function () {
+    document.documentElement.setAttribute("data-tema", temaActual() === "oscuro" ? "claro" : "oscuro");
+    pintarBotonTema();
+  });
+  pintarBotonTema();
+
+  // ---------- Tamaño de letra A- / A+ ----------
+  var tamanos = [0.95, 1.05, 1.125, 1.25, 1.4];
+  var indiceTamano = 2;
+  function aplicarTamano() {
+    document.documentElement.style.setProperty("--tamano", tamanos[indiceTamano] + "rem");
+  }
+  document.getElementById("letraMenos").addEventListener("click", function () {
+    if (indiceTamano > 0) { indiceTamano--; aplicarTamano(); }
+  });
+  document.getElementById("letraMas").addEventListener("click", function () {
+    if (indiceTamano < tamanos.length - 1) { indiceTamano++; aplicarTamano(); }
+  });
+
+  // ---------- Copiar texto ----------
+  function copiar(texto, aviso) {
+    function listo() {
+      aviso.textContent = "¡Copiado!";
+      setTimeout(function () { aviso.textContent = ""; }, 2200);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(texto).then(listo, function () { copiaManual(); });
+    } else {
+      copiaManual();
+    }
+    function copiaManual() {
+      var area = document.createElement("textarea");
+      area.value = texto;
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      try { document.execCommand("copy"); listo(); } catch (e) { aviso.textContent = "No se pudo copiar"; }
+      area.remove();
+    }
+  }
+  document.getElementById("copiarIdea").addEventListener("click", function () {
+    copiar(document.getElementById("textoIdea").textContent.trim(),
+           document.getElementById("avisoIdea"));
+  });
+  document.querySelectorAll("[data-copiar-cita]").forEach(function (boton) {
+    boton.addEventListener("click", function () {
+      var cita = boton.parentElement.querySelector("blockquote");
+      copiar(cita.textContent.trim(), boton.nextElementSibling);
+    });
+  });
+
+  // ---------- Buscador con resaltado y conteo ----------
+  var contenido = document.getElementById("contenido");
+  var campo = document.getElementById("campoBuscar");
+  var conteo = document.getElementById("conteo");
+  var botonAnterior = document.getElementById("anterior");
+  var botonSiguiente = document.getElementById("siguiente");
+  var botonLimpiar = document.getElementById("limpiar");
+  var marcas = [];
+  var marcaActual = -1;
+
+  function quitarMarcas() {
+    contenido.querySelectorAll("mark").forEach(function (m) {
+      m.replaceWith(document.createTextNode(m.textContent));
+    });
+    contenido.normalize();
+    marcas = [];
+    marcaActual = -1;
+  }
+  function mostrarConteo() {
+    if (!marcas.length) {
+      conteo.textContent = campo.value.trim() ? "Sin resultados" : "";
+    } else {
+      conteo.textContent = (marcaActual + 1) + " de " + marcas.length;
+    }
+    var hay = marcas.length > 0;
+    botonAnterior.hidden = !hay;
+    botonSiguiente.hidden = !hay;
+    botonLimpiar.hidden = !campo.value.trim();
+  }
+  function irAMarca(indice) {
+    if (!marcas.length) return;
+    marcaActual = (indice + marcas.length) % marcas.length;
+    marcas.forEach(function (m, i) { m.classList.toggle("activo", i === marcaActual); });
+    marcas[marcaActual].scrollIntoView({ behavior: "smooth", block: "center" });
+    mostrarConteo();
+  }
+  function buscar() {
+    quitarMarcas();
+    var palabra = campo.value.trim();
+    if (palabra.length < 2) { mostrarConteo(); return; }
+    var buscada = palabra.toLowerCase();
+    var caminante = document.createTreeWalker(contenido, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (nodo) {
+        if (!nodo.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        if (nodo.parentElement.closest("button, .aviso")) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var nodos = [];
+    while (caminante.nextNode()) nodos.push(caminante.currentNode);
+    nodos.forEach(function (nodo) {
+      var texto = nodo.nodeValue;
+      var minusculas = texto.toLowerCase();
+      var desde = 0;
+      var pos = minusculas.indexOf(buscada, desde);
+      if (pos === -1) return;
+      var fragmento = document.createDocumentFragment();
+      while (pos !== -1) {
+        fragmento.appendChild(document.createTextNode(texto.slice(desde, pos)));
+        var marca = document.createElement("mark");
+        marca.textContent = texto.slice(pos, pos + palabra.length);
+        fragmento.appendChild(marca);
+        marcas.push(marca);
+        desde = pos + palabra.length;
+        pos = minusculas.indexOf(buscada, desde);
+      }
+      fragmento.appendChild(document.createTextNode(texto.slice(desde)));
+      nodo.replaceWith(fragmento);
+    });
+    if (marcas.length) { irAMarca(0); } else { mostrarConteo(); }
+  }
+  document.getElementById("formBuscar").addEventListener("submit", function (e) {
+    e.preventDefault();
+    buscar();
+  });
+  campo.addEventListener("input", function () {
+    if (!campo.value.trim()) { quitarMarcas(); mostrarConteo(); }
+  });
+  botonSiguiente.addEventListener("click", function () { irAMarca(marcaActual + 1); });
+  botonAnterior.addEventListener("click", function () { irAMarca(marcaActual - 1); });
+  botonLimpiar.addEventListener("click", function () {
+    campo.value = "";
+    quitarMarcas();
+    mostrarConteo();
+    campo.focus();
+  });
+
+  // ---------- Pestañas con el código separado ----------
+  // El código de cada archivo va guardado en bloques de texto de la página.
+  var cierre = "<" + "/script";
+  function leerCodigo(id) {
+    var bloque = document.getElementById(id);
+    if (!bloque) return "";
+    return (bloque.value || bloque.textContent).split("<\\/script").join(cierre).split("&" + "lt;script").join("<" + "script").split("&" + "lt;link").join("<" + "link").split("&" + "lt;/textarea").join("<" + "/textarea").trim() + "\n";
+  }
+  var archivos = {
+    "index.html": leerCodigo("codigo-index"),
+    "estilo.css": leerCodigo("codigo-estilo"),
+    "script.js": leerCodigo("codigo-script")
+  };
+  var archivoActual = "index.html";
+  var visor = document.getElementById("visorCodigo");
+  var botonCopiarCodigo = document.getElementById("copiarCodigo");
+  var botonDescargarCodigo = document.getElementById("descargarCodigo");
+  var avisoCodigo = document.getElementById("avisoCodigo");
+
+  function mostrarArchivo(nombre) {
+    archivoActual = nombre;
+    visor.textContent = archivos[nombre];
+    visor.scrollTop = 0;
+    visor.scrollLeft = 0;
+    botonCopiarCodigo.textContent = "Copiar " + nombre;
+    botonDescargarCodigo.textContent = "Descargar " + nombre;
+    document.querySelectorAll(".pestana").forEach(function (p) {
+      var activa = p.dataset.archivo === nombre;
+      p.classList.toggle("activa", activa);
+      p.setAttribute("aria-selected", activa ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".pestana").forEach(function (p) {
+    p.addEventListener("click", function () { mostrarArchivo(p.dataset.archivo); });
+  });
+  mostrarArchivo("index.html");
+
+  botonCopiarCodigo.addEventListener("click", function () {
+    copiar(archivos[archivoActual], avisoCodigo);
+  });
+  botonDescargarCodigo.addEventListener("click", function () {
+    var tipo = archivoActual.endsWith(".css") ? "text/css"
+      : archivoActual.endsWith(".js") ? "text/javascript" : "text/html";
+    var blob = new Blob([archivos[archivoActual]], { type: tipo + ";charset=utf-8" });
+    var enlace = document.createElement("a");
+    enlace.href = URL.createObjectURL(blob);
+    enlace.download = archivoActual;
+    document.body.appendChild(enlace);
+    enlace.click();
+    enlace.remove();
+    setTimeout(function () { URL.revokeObjectURL(enlace.href); }, 4000);
+    avisoCodigo.textContent = "Descargando " + archivoActual;
+    setTimeout(function () { avisoCodigo.textContent = ""; }, 2200);
+  });
+})();
+</textarea>
+
+<script src="script.js" defer></script>
+</body>
+</html>

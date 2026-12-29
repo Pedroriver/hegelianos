@@ -1,0 +1,27 @@
+McLellan, Marx y los jóvenes hegelianos — resumen
+==================================================
+
+Cómo abrir la página
+--------------------
+1. Descomprime el ZIP.
+2. Deja juntos, en una misma carpeta y sin renombrarlos:
+   index.html, estilo.css, script.js y la carpeta assets
+   (dentro va portada.webp).
+3. Haz doble clic en index.html.
+
+Cómo editarla sin romperla
+--------------------------
+- Edita con el Bloc de notas o Visual Studio Code.
+- Guarda el cambio y refresca la página con F5.
+- Si algo se rompe, deshaz con Ctrl+Z y vuelve a guardar.
+
+Guía rápida de líneas
+---------------------
+- Título de la pestaña: index.html, línea 8.
+- estilo.css se carga en index.html, línea 12.
+- La portada se busca en index.html, línea 52, como assets/portada.webp:
+  la carpeta assets debe quedar junto a los tres archivos.
+- script.js se carga en index.html, línea 1026.
+- Color de fondo: estilo.css, línea 3 (--fondo: #f4f1e8).
+- Color azul principal: estilo.css, línea 8 (--rojo: #274472).
+- Tamaño de letra: estilo.css, línea 15 (--tamano: 1.125rem).
